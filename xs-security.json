@@ -1,0 +1,19 @@
+{
+  "xsappname": "sf-feedback-automation",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.TriggerProcessingRole",
+      "description": "Trigger feedback processing job"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "TriggerProcessingRole",
+      "description": "Can trigger feedback processing",
+      "scope-references": [
+        "$XSAPPNAME.TriggerProcessingRole"
+      ]
+    }
+  ]
+}

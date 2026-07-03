@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback Upload</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <div class="header">
+    <img src="ey-banner.png" alt="EY Banner" />
+  </div>
+
+  <div class="container">
+    <div class="card">
+
+      <h1>Feedback Upload</h1>
+      <p class="subtitle">
+        Upload Excel file or process existing SFTP files
+      </p>
+
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username" />
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password" />
+      </div>
+
+      <div class="form-group">
+        <label>Select Excel File</label>
+        <input type="file" id="fileInput" accept=".xlsx,.xls" />
+      </div>
+
+      <div class="button-row">
+        <button class="btn primary" id="uploadBtn">
+          Upload & Process
+        </button>
+
+        <button class="btn secondary" id="sftpBtn">
+          Process SFTP Files
+        </button>
+      </div>
+
+      <div id="status" class="status"></div>
+
+      <div id="result" class="result hidden">
+        <h3>Processing Result</h3>
+        <pre id="resultBox"></pre>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

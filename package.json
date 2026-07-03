@@ -1,0 +1,43 @@
+{
+  "name": "sf-feedback-automation",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap-cloud-sdk/http-client": "^4.7.0",
+    "@sap-cloud-sdk/resilience": "^4.7.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "node-cron": "^4.4.1",
+    "ssh2-sftp-client": "^12.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9"
+  },
+  "cds": {
+    "requires": {
+      "SFSF": {
+        "kind": "rest",
+        "requestTimeout": 180000,
+        "[production]": {
+          "credentials": {
+            "destination": "SFSF",
+            "requestTimeout": 180000
+          }
+        }
+      }
+    },
+    "[production]": {
+      "requires": {
+        "auth": "xsuaa"
+      }
+    }
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true
+}

@@ -1,0 +1,124 @@
+
+.header {
+  width: 100%;
+  background: #1d1f2b;
+}
+
+.header img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e6ecf2);
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  width: 450px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Buttons */
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.primary {
+  background: #000306;
+  color: white;
+}
+
+.primary:hover {
+  background: #000306;
+}
+
+.secondary {
+  background: #000306;
+  color: white;
+}
+
+.secondary:hover {
+  background: #000306;
+}
+
+/* Status */
+.status {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Result box */
+.result {
+  margin-top: 20px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+pre {
+  white-space: pre-wrap;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none;
+}
